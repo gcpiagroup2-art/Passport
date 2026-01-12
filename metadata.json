@@ -1,0 +1,5 @@
+{
+  "name": "PassportPro AI",
+  "description": "Professional passport photo creator with AI compliance checking. Auto-crops to 35x45mm and compresses to <250KB.",
+  "requestFramePermissions": []
+}
